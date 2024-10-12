@@ -2,3 +2,4 @@ DACOS/
 results/
 final_codebert_model/
 final_codebert_tokenizer/
+logs/
